@@ -27,12 +27,12 @@ The system must be able to conclude that no meaningful industry is emerging. It 
 
 ## Current status
 
-This repository is at the research-design stage. The first milestone is a defensible research charter, operational definitions, a historical case-study protocol, and a forecast evaluation standard. Software should follow the research requirements rather than dictate them.
+This repository is at the research-design stage. The first milestone is a defensible research charter, operational definitions, a historical case-study protocol, a forecast evaluation standard, and a versioned taxonomy. Software should follow the research requirements rather than dictate them.
 
 ## Repository map
 
 - research/charter/ — mission, scope, definitions, and governance.
-- research/methodology/ — case-study, signal, forecasting, and evaluation protocols.
+- research/methodology/ — case-study, taxonomy, signal, forecasting, and evaluation protocols.
 - research/literature/ — annotated research references.
 - research/reports/ — published and internal research reports.
 - data/schemas/ — versioned data contracts.
@@ -55,4 +55,4 @@ This repository is at the research-design stage. The first milestone is a defens
 
 The project will proceed through research design, historical dataset construction, a reproducible retrospective benchmark, a minimal evidence and forecast ledger, and only then continuous autonomous monitoring.
 
-See the Research Charter at research/charter/RESEARCH_CHARTER.md for the governing document.
+See the [Research Charter](research/charter/RESEARCH_CHARTER.md) for the governing document and the [Industrial Taxonomy](research/methodology/INDUSTRIAL_TAXONOMY.md) for the classification framework.
